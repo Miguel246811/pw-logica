@@ -1,9 +1,19 @@
-def quadrado(n):
-    return n * n
+alunos = {}
+def cadatrar(nome, nota):
+    alunos[nome] = nota
 
-def cubo(n):
-    return n * n * n
-valor = int(input("Digite o valor: "))
+def buscar(nome):
+    return alunos.get(nome)
 
-print(f"Quadrado de {valor}: {quadrado(valor)}")
-print(f"(Cubo de {valor}: {cubo(valor)})")
+def media_geral():
+    if len(alunos) == 0:
+        return None
+    return sum(alunos.values()) / len(alunos)
+
+cadastrar("Ana", 8.5)
+cadastrar("Bruno", 6.0)
+cadastrar("Carla", 9.2)
+
+print(f"Nota da Ana:  {buscar('Ana')}")
+print(f"Nota do Diego: {buscar('Diego')}")
+print(f"Média geral: {media_geral():.2f}")
