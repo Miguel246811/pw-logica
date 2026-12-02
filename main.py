@@ -1,19 +1,9 @@
-prod1 = input("Nome do produto 1: ")
-prod2 = input("Nome do produto 2: ")
-prod3 = input("Nome do produto 3: ")
+def aumento(sal1):
+    return sal1 * 0.15
 
-prod1v = float(input("Valor do produto 1: "))
-prod2v = float(input("Valor do produto 2: "))
-prod3v = float(input("Valor do produto 3: "))
+def total(sal2):
+    return sal2 + sal3
 
-prod1q = int(input("Quantidade do produto 1: "))
-prod2q = int(input("Quantidade do produto 2: "))
-prod3q = int(input("Quantidade do produto 3: "))
+sal1 = float(input("Digte seu salário: R$"))
 
-valt1 = (prod1q * prod1v)
-valt2 = (prod2q * prod2v)
-valt3 = (prod3q * prod3v)
-
-valt = (valt1 + valt2 + valt3)
-
-print(f"O valor total das compras foi de {valt}")
+print(f"\nSeu salário é de: R$ {aumento(sal1) + sal1:.2f}")
