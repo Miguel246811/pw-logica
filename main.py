@@ -1,9 +1,4 @@
-def aumento(sal1):
-    return sal1 * 0.15
+sal2 = (sal1 * 0.15)
+sal3 = (sal2 + sal1)
 
-def total(sal2):
-    return sal2 + sal3
-
-sal1 = float(input("Digte seu salário: R$"))
-
-print(f"\nSeu salário é de: R$ {aumento(sal1) + sal1:.2f}")
+print(f"\nSeu novo salário é de R${sal3:.2f}")
