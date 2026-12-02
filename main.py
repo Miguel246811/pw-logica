@@ -1,4 +1,8 @@
-sal2 = (sal1 * 0.15)
-sal3 = (sal2 + sal1)
+tempec = float(input("Temperatura em celsius: "))
+tempecf = float(input("Temperatura em FAHRENHEIT: "))
 
-print(f"\nSeu novo salário é de R${sal3:.2f}")
+tempcf = (tempec * 1.8) + 32
+tempcf + (tempcf -32)/ 1.8
+
+print(f"\nCelsius para fahrenheit = {tempcf}")
+print(f"Fahrenheit para celsius = {tempcf}")
