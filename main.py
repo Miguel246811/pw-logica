@@ -1,15 +1,9 @@
-num1 = float(input("Digite o num1: "))
-num2 = float(input("Digite o num2: "))
+nu1 = int(input("Digite um número"))
 
-soma = num1 + num2
-sunbtração = num1 - num2
-multiplicação = num1 * num2
-print(f"\nSoma: {soma}")
-print(f"\nSubtração: {subtração}")
-print(f"\nMultiplicação: {multiplicação}")
+dobro = num1 * 2
+triplo = num1 * 3
+metade = num1 / 2
 
-if num2 != 0:
-    divisao = num1 / num2
-    print(f"Divisão: {divisao}")
-else:
-    print("Divisão: Não é possível dividir por zero.")
+print(f"O DOBRO do seu númeroé: {dobro}")
+print(f"O TRIPLO do seu númeroé: {triplo}")
+print(f"A METADE do seu númeroé: {metade}")
